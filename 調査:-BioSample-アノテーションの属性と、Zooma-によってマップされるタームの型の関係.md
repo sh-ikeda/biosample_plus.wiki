@@ -55,12 +55,13 @@ ChIP-Atlas のヒトサンプル 38038 を用いて調査を行った。
 `cell line` `cell type` `tissue` `disease` `source name`
 であるものの Zooma propertyType の分布は下図の通り。
 
-![](https://drive.google.com/open?id=1Vh2Qqm2o0ti1xHCniaJKEabgsm97fcig)
+![](https://github.com/sh-ikeda/biosample_plus/wiki/images/fig1.png)
 
 BioSample Attribute が  
 `cell line` `cell type` `tissue` `disease` `source name` である値は、Zooma によって  
 `cell line` `cell type` `organism part` `disease` のいずれかにマップされやすい。  
-Attribute が `cell type` のものが `disease` にマップされるとかは結構あるし、  
+Attribute が `cell line` のものは当然 `cell line` にマップされやすいといった傾向は当然あるが、  
+Attribute が `cell type` のものが `disease` にマップされるといった例も少なくない。  
 また `source name` のマッピング先は多岐にわたるが概ねこれら４つに収まる。
 
 よって方針として、ゴールとなる属性を先に決めておくのではなく、上記５種の Attribute 名から値を取ってきて Zooma に投げ、  
